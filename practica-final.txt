@@ -1,0 +1,39 @@
+---------------------------------------------------
+Problematica: la empresa Supertech tiene problemas en la conversión del TC
+---------------------------------------------------
+
+---------------------------------------------------
+Algoritmo:
+1. Definir el valor actual del Euro y Dolar respecto del Peso Mexicano
+2. Solicitar al usuario el tipo de conversión (Euro a Mex o Dolar a Mex)
+3. Solicitar al usuario el monto a convertir.
+4. Realizar la conversión utilizando el TC correspondiente.
+5. Mostrar al usuario el resultado de la conversión
+---------------------------------------------------
+
+---------------------------------------------------
+Pseudocógio
+
+Inicio
+    # Paso 1: Definir el valor actual del Euro y Dolar respecto del Peso Mexicano
+    Definir TC_eur_a_mex = 23.70
+    Definir TC_usd_mex = 20.75
+
+    # Paso 2: Solicitar al usuario el tipo de conversión (Euro a Mex o Dolar a Mex)
+    Mostrar mensaje: "Ingrese la moneda de origen para la conversión (EUR/USD): "
+
+    # Paso 3: Solicitar al usuario el monto a convertir
+    Mostrar mensaje: "Ingrese el monto a convertir: "
+    
+
+    # Paso 4: Realizar la conversión utilizando el TC correspondiente
+    
+    Si tipo_conversion == "EUR"
+        Calcular resultado = monto_a_convertir * eur_a_mex
+        Mostrar mensaje: "El resultado de la conversion de EUR a MEX es: ", resultado
+    Sino si tipo_conversion == "USD"
+        Calcular resultado = monto_a_convertir * usd_a_mex
+        Mostrar mensaje: "El resultado de la conversion de USD a MEX es: ", resultado
+    Sino
+        Mostrar mensaje: "No está disponible este tipo de conversion actualmente"
+Fin
